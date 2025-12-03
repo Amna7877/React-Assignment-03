@@ -1,0 +1,45 @@
+ul {
+list-style: none;
+padding: 0;
+margin: 20px auto;
+width: 220px;
+background-color: #fff;
+border-radius: 12px;
+padding: 15px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+ul li {
+padding: 10px 12px;
+margin: 8px 0;
+font-size: 18px;
+font-weight: 600;
+border-radius: 8px;
+transition: 0.3s ease;
+cursor: pointer;
+}
+
+ul li:hover {
+transform: translateX(6px);
+background: #f7f7f7;
+}
+
+#strawberry {
+color: #ff1744;   
+}
+
+#blueberry {
+color: #3f51b5;   
+}
+
+#peach {
+color: #ff8a65;   
+}
+
+#kiwi {
+color: #45d01e;  
+}
+
+#cherry {
+color: #e4216f;   
+}
